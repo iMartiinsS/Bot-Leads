@@ -1,0 +1,26 @@
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Credenciais — NUNCA commitar
+.env
+credenciais.json
+
+# Logs gerados pelo bot
+*.log
+
+# CSVs de exportação
+leads_*.csv
+backup_sessao_*.csv
+
+# Estado e cache de runtime
+estado_dia.json
+followups.json
+cache_perfis.json
+
+# Atalho do Windows
+*.lnk
+
+# Configuração local do Claude Code
+.claude/
